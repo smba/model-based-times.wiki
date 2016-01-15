@@ -9,3 +9,4 @@
 * [Misc](http://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend)
 * [ATL goes Java](https://wiki.eclipse.org/ATL/Developer_Guide#Core_API)
 * [Plugin Integration](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.rse.doc.isv%2Fguide%2Ftutorial%2FpdeProject.html)
+* [Call Plugin Method from another Plugin in Eclipse] (http://stackoverflow.com/questions/34414233/how-to-call-a-plugin-method-from-another-plugin-in-eclipse)
