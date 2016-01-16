@@ -12,3 +12,5 @@
 * [Call Plugin Method from another Plugin in Eclipse] (http://stackoverflow.com/questions/34414233/how-to-call-a-plugin-method-from-another-plugin-in-eclipse)
 
 http://stackoverflow.com/questions/12624603/how-to-export-an-eclipse-plugin-with-dependencies
+
+http://stackoverflow.com/questions/2869693/eclipse-plugin-project-with-other-project-dependencies
