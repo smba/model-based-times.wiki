@@ -11,8 +11,3 @@
 * [Plugin Integration](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.rse.doc.isv%2Fguide%2Ftutorial%2FpdeProject.html)
 * [Call Plugin Method from another Plugin in Eclipse] (http://stackoverflow.com/questions/34414233/how-to-call-a-plugin-method-from-another-plugin-in-eclipse)
 
-http://stackoverflow.com/questions/12624603/how-to-export-an-eclipse-plugin-with-dependencies
-
-http://stackoverflow.com/questions/2869693/eclipse-plugin-project-with-other-project-dependencies
-
-http://stackoverflow.com/questions/3741205/get-a-file-location-in-eclipse-plugin
